@@ -1,5 +1,0 @@
-package com.msproject1.dao;
-
-public interface CustomerRepository {
-
-}

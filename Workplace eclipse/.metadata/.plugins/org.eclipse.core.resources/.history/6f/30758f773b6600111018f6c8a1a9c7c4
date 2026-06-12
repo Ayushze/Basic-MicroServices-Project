@@ -1,5 +1,0 @@
-package com.msproject2.dao;
-
-public interface OrderRepository {
-
-}

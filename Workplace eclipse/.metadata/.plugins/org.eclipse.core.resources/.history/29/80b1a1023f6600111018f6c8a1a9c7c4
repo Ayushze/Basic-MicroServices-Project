@@ -1,8 +1,0 @@
-spring.application.name=MsProject1_Order
-server.port=8082
-spring.datasource.url=jdbc:h2:mem:orders_db
-spring.datasource.driverClassName=org.h2.Driver
-spring.jpa.hibernate.ddl-auto=update
-
-# Customer Service URL
-customer.service.url=http://localhost:8081/customers
