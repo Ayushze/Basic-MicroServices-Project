@@ -1,0 +1,23 @@
+package com.msproject2.controller;
+
+import org.springframework.data.domain.Page;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.msproject2.model.Order;
+import com.msproject2.service.OrderService;
+
+@RestController
+@RequestMapping("/v1")
+public class OrderController {
+	
+	private final OrderService orderService;
+	
+	
+	
+	@GetMapping("/getAllOrderByFields")
+	public Page<Order> getAllOrderByFields(int page, int size, String sortBy, String direction, String keyword){
+		return O
+	}
+}

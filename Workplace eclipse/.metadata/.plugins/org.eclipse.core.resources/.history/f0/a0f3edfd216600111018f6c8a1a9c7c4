@@ -1,0 +1,5 @@
+package com.msproject1.dao;
+
+public class CustomerRepository {
+
+}
